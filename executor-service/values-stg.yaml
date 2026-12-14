@@ -18,7 +18,7 @@ observability:
 
 service:
   type: ClusterIP
-  headless: true
+  headless: false
   port: 8083
 
 # Bắt buộc 2 replica: mỗi pod gồm app JVM (512Mi limit) + sidecar dind
