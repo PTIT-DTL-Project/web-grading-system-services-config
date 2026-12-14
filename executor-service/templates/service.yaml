@@ -6,6 +6,9 @@ metadata:
     app: {{ include "executor-service.name" . }}
 spec:
   type: {{ .Values.service.type }}
+{{ if .Values.service.headless }}
+  clusterIP: None
+{{ end }}
   ports:
     - port: {{ .Values.service.port }}
       targetPort: {{ .Values.service.port }}
