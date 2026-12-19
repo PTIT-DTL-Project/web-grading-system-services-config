@@ -34,6 +34,9 @@ ai:
     maxCompletionTokens: 8092
 
 agent:
+  timeline:
+    # false: ẩn suy luận của AI, chỉ hiện "AI đang xử lý"; true: hiện theo thời gian thực.
+    streamReasoning: false
   limits:
     maxModelSteps: 8
     maxToolCalls: 12

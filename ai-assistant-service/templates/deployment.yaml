@@ -184,6 +184,8 @@ spec:
               value: {{ .Values.agent.context.toolMaxTokens | quote }}
             - name: AGENT_STORED_TOOL_RESULT_TTL_MINUTES
               value: {{ .Values.agent.context.storedToolResultTtlMinutes | quote }}
+            - name: AGENT_STREAM_REASONING
+              value: {{ .Values.agent.timeline.streamReasoning | quote }}
           resources:
             {{- toYaml .Values.resources | nindent 12 }}
           # Probes target Spring Boot's Kubernetes health groups, NOT the root
