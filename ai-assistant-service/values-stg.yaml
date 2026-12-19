@@ -29,16 +29,16 @@ resources:
     memory: 256Mi
 
 ai:
-  maxCompletionTokens: 4096
+  maxCompletionTokens: 8092
   explanation:
-    maxCompletionTokens: 4096
+    maxCompletionTokens: 8092
 
 agent:
   limits:
     maxModelSteps: 8
     maxToolCalls: 12
     maxModelAttempts: 16
-    maxValidationRepairs: 2
+    maxValidationRepairs: 3
     maxLookupRounds: 1
     activeTimeoutSeconds: 120
   retry:
@@ -49,7 +49,7 @@ agent:
     outputReserve: 4096
     safetyMargin: 2000
     historyWindowSize: 10
-    toolSearchLimit: 6
+    toolSearchLimit: 5
     historyMaxTokens: 40000
     toolMaxTokens: 24000
     storedToolResultTtlMinutes: 60
