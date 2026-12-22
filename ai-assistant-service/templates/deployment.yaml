@@ -72,6 +72,11 @@ spec:
             # Sibling read path (internal result-service API).
             - name: RESULT_SERVICE_URI
               value: http://grading-result-service:8084
+            # Submission read path (agent tools: submission history, pending assignments).
+            # Binds feign.submission-service.url directly: application.yaml does not
+            # declare it, so without this the client falls back to localhost:8082.
+            - name: FEIGN_SUBMISSIONSERVICE_URL
+              value: http://grading-submission-service:8082
             # LLM provider settings from the ai-credentials secret (created by
             # deploy/setup-namespace.sh). Blank AI_API_KEY = fallback mode.
             - name: AI_PROVIDER
